@@ -6,7 +6,7 @@ An Android blood donation management application that connects blood donors with
 | Name | SAP ID |
 |------|--------|
 | Aftab | 70145317 |
-| [Member 2 Name] | [SAP ID] |
+| [Moazzam Wasim] | [70144937|
 
 ## Main Features
 - Animated Splash Screen with custom app icon
