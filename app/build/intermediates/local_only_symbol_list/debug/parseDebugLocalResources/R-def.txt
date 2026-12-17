@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable wave_bg
+id age
+id blood
+id bottomNav
+id city
+id contact
+id delete
+id details
+id edit
+id fragmentContainer
+id name
+id nav_donors
+id nav_home
+id nav_profile
+id nav_requests
+id phone
+id save
+layout activity_donor_details
+layout activity_donor_form
+layout activity_main
+menu bottom_nav
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
+string gcm_defaultSenderId
+string google_api_key
+string google_app_id
+string google_crash_reporting_api_key
+string google_storage_bucket
+string project_id
+style LifeLinkActiveIndicator
+style Theme.BloodDonation
